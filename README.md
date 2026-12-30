@@ -26,6 +26,7 @@ Below is the directory of all currently published privacy policies for our apps 
 | **Arrow Maze** | [📄 View Privacy Policy](./arrow-maze.md) | November 17, 2026 | 🟢 Active |
 | **Squirrel Run** | [📄 View Privacy Policy](./squirrel-run.html) | December 29, 2026 | 🟢 Active |
 | **Water Run** | [📄 View Privacy Policy](./water-run.html) | December 30, 2026 | 🟢 Active |
+| **Overloaded Auto** | [📄 View Privacy Policy](./overloaded-auto.html) | December 30, 2026 | 🟢 Active |
 
 > **Note for Users:** If you are viewing this page on our GitHub Pages site, simply click the link above to view the detailed privacy policy for the application you are using.
 
